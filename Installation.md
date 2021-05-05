@@ -42,3 +42,6 @@ If the service starts without any errors, you can
 
 ### 6. Enable service at system startup
 If you want to automatically start this service at server reboot, just execute `systemctl enable plesk-monitoring`.
+
+
+## Please note that running on a external server is strongly adviced!
