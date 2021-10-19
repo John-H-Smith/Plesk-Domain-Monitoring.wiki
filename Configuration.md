@@ -10,8 +10,8 @@ exports.plesk_host = {
 exports.period = 3;                                                           // Time in minutes between checks
 
 exports.whitelisted_urls = [                                                  // List of domains in the plesk server which shouldn't be checked
-    'site1.com',                                                          
-    'site2.com'
+    { domain: 'site1.com', status: 500 },                                     // Allow whitelisting with specific status code
+    { domain: 'site2.com' }
 ];
 
 exports.sender_mail = {
